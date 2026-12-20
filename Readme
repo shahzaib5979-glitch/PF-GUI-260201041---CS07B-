@@ -1,0 +1,43 @@
+# PF GUI – Pixel Art Gallery Card
+**Artwork:** Moonlit Lighthouse  
+**Student:** Shahzaib  
+**Registration No:** 260201041  
+**Section:** CS07 B  
+**GUI library:** OpenGL with FreeGLUT  
+**Grid:** 24 × 24  
+**Palette:** 11 colors (including background code 0)
+## Deliverables
+1. `main.cpp` – complete C++ source code using OpenGL/FreeGLUT.
+2. `pixel_gallery` – Linux executable, created by compiling on Ubuntu.
+3. `output.png` – visual artwork preview; capture a fresh screenshot from the running OpenGL program for final submission if required.
+4. `README.md` – project and build instructions.
+## Programming Fundamentals requirements
+The program uses variables, strings, a 1D string array, a 24×24 integer array, nested loops, `if`, `switch`, and simple functions. Pixel totals are counted dynamically by scanning the 2D array. It does not define classes or custom structs, use recursion, or use advanced STL containers. OpenGL/FreeGLUT library APIs are used for window creation and drawing.
+## Install OpenGL development libraries on Ubuntu
+After any active Ubuntu release upgrade has completely finished, run:
+```bash
+sudo apt update
+sudo apt install build-essential freeglut3-dev libglu1-mesa-dev
+## Build and run
+```bash
+cd PF-GUI-260201041-CS07B
+make
+./pixel_gallery
+```
+Close the window to exit.
+## GitHub
+Create a public repository named `PF-GUI-260201041-CS07B`, then run:
+```bash
+git init
+git add main.cpp Makefile README.md output.png
+git commit -m "Use OpenGL for PF pixel art gallery"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/PF-GUI-260201041-CS07B.git
+git push -u origin main
+```
+After building on Ubuntu, add the Linux executable:
+```bash
+git add pixel_gallery
+git commit -m "Add Linux OpenGL executable"
+git push
+```
